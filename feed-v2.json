@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "vermeer-pearl",
+      "publishAt": "2026-12-21T00:00:00Z",
+      "title": "The Weight of Light",
+      "artist": "Johannes Vermeer",
+      "work": "Girl with a Pearl Earring",
+      "year": "c. 1665",
+      "note": "No window, no room. Only light on a face.",
+      "question": "What is the light touching near you?",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/960px-1665_Girl_with_a_Pearl_Earring.jpg",
+        "full": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/960px-1665_Girl_with_a_Pearl_Earring.jpg"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "vangogh-starry",
+      "publishAt": "2026-12-14T00:00:00Z",
+      "title": "The Silence Between Stars",
+      "artist": "Vincent van Gogh",
+      "work": "The Starry Night",
+      "year": "1889",
+      "note": "The sky moves. The village holds still.",
+      "question": "What is moving while everything else waits?",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+        "full": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "hokusai-wave",
+      "publishAt": "2026-12-07T00:00:00Z",
+      "title": "A Moment Held",
+      "artist": "Katsushika Hokusai",
+      "work": "The Great Wave off Kanagawa",
+      "year": "c. 1831",
+      "note": "The instant before the water falls.",
+      "question": "What is about to change in front of you?",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg",
+        "full": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+      "license": "Public domain"
+    },
+    {
+      "id": "hammershoi-interior",
+      "publishAt": "2026-11-30T00:00:00Z",
+      "title": "The Quiet Interior",
+      "artist": "Vilhelm Hammershøi",
+      "work": "Interior. Strandgade 30",
+      "year": "1901",
+      "note": "A quiet room, and very little in it.",
+      "question": "What does the quiet in your room look like?",
+      "image": {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/19/Vilhelm_Hammersh%C3%B8i_-_Interior._Strandgade_30%2C_1901._St%C3%A4delscher_Museums-Vereins_e._V._St%C3%A4del_Museum%2C_Frankfurt.jpg",
+        "full": "https://upload.wikimedia.org/wikipedia/commons/1/19/Vilhelm_Hammersh%C3%B8i_-_Interior._Strandgade_30%2C_1901._St%C3%A4delscher_Museums-Vereins_e._V._St%C3%A4del_Museum%2C_Frankfurt.jpg"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i_-_Interior._Strandgade_30%2C_1901._St%C3%A4delscher_Museums-Vereins_e._V._St%C3%A4del_Museum%2C_Frankfurt.jpg",
+      "license": "Public domain"
+    }
+  ]
+}
