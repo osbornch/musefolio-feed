@@ -80,6 +80,22 @@
       },
       "source": "https://www.artic.edu/artworks/72801",
       "license": "Public domain"
+    },
+    {
+      "id": "2027-w01-moillon-fruit-asparagus",
+      "publishAt": "2027-01-04T00:00:00Z",
+      "title": "What the Table Holds",
+      "artist": "Louise Moillon",
+      "work": "Still Life with a Basket of Fruit and a Bunch of Asparagus",
+      "year": "1630",
+      "note": "A full basket, a tied bundle of asparagus, and a few small drops on the tabletop.",
+      "question": "What small thing on a table near you did you almost miss?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/87d426ca-4537-1386-50bf-6c2d5a5d7d17/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/87d426ca-4537-1386-50bf-6c2d5a5d7d17/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/62450",
+      "license": "Public domain"
     }
   ]
 }
