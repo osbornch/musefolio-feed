@@ -64,6 +64,22 @@
       },
       "source": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i_-_Interior._Strandgade_30%2C_1901._St%C3%A4delscher_Museums-Vereins_e._V._St%C3%A4del_Museum%2C_Frankfurt.jpg",
       "license": "Public domain"
+    },
+    {
+      "id": "2026-w53-twachtman-icebound",
+      "publishAt": "2026-12-28T00:00:00Z",
+      "title": "Where the Water Stays Open",
+      "artist": "John Henry Twachtman",
+      "work": "Icebound",
+      "year": "c. 1889",
+      "note": "Snow closes in around dark water, while a few orange leaves hold their color.",
+      "question": "Where do you see one warm color in the cold around you?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/3ae75415-0551-ae17-c478-3b8687a6f246/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/3ae75415-0551-ae17-c478-3b8687a6f246/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/72801",
+      "license": "Public domain"
     }
   ]
 }
