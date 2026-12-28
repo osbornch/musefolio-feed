@@ -96,6 +96,22 @@
       },
       "source": "https://www.artic.edu/artworks/62450",
       "license": "Public domain"
+    },
+    {
+      "id": "2027-w02-lu-zhi-pulling-oars",
+      "publishAt": "2027-01-11T00:00:00Z",
+      "title": "Room to Drift",
+      "artist": "Lu Zhi",
+      "work": "Pulling Oars under Clearing Autumn Skies 晴秋涉櫂圖",
+      "year": "c. 1545",
+      "note": "A small boat rests near the trees, and far across the water the rocky peaks rise.",
+      "question": "What is the farthest thing you can see from where you are?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/87565374-6bad-9892-7f4f-cf3fa9e8486d/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/87565374-6bad-9892-7f4f-cf3fa9e8486d/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/79310",
+      "license": "Public domain"
     }
   ]
 }
