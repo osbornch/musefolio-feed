@@ -99,7 +99,7 @@
     },
     {
       "id": "2027-w02-lu-zhi-pulling-oars",
-      "publishAt": "2027-01-11T00:00:00Z",
+      "publishAt": "2026-12-30T08:00:00Z",
       "title": "Room to Drift",
       "artist": "Lu Zhi",
       "work": "Pulling Oars under Clearing Autumn Skies 晴秋涉櫂圖",
@@ -111,6 +111,102 @@
         "full": "https://www.artic.edu/iiif/2/87565374-6bad-9892-7f4f-cf3fa9e8486d/full/1686,/0/default.jpg"
       },
       "source": "https://www.artic.edu/artworks/79310",
+      "license": "Public domain"
+    },
+    {
+      "id": "2026-12-31-fantin-latour",
+      "publishAt": "2026-12-31T08:00:00Z",
+      "title": "White Cloth, Dark Wall",
+      "artist": "Henri Fantin-Latour",
+      "work": "Still Life: Corner of a Table",
+      "year": "1873",
+      "note": "Pale blossoms lean in front of a white cloth, where glass and silver catch the light.",
+      "question": "Which object near you is catching the light right now?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/85d05bad-1205-6de5-e75c-ec9113a626ab/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/85d05bad-1205-6de5-e75c-ec9113a626ab/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/75507",
+      "license": "Public domain"
+    },
+    {
+      "id": "2027-01-01-hiroshige",
+      "publishAt": "2027-01-01T08:00:00Z",
+      "title": "Setting Out in Mist",
+      "artist": "Utagawa Hiroshige",
+      "work": "Mishima: Morning Mist (Mishima, asagiri)",
+      "year": "c. 1833/34",
+      "note": "Travelers move through pale mist while the shapes behind them fade to gray.",
+      "question": "What looks softer or farther away than usual today?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/c047003a-949c-a581-7c5a-2c415e8cac75/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/c047003a-949c-a581-7c5a-2c415e8cac75/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/10926",
+      "license": "Public domain"
+    },
+    {
+      "id": "2027-01-02-boudin",
+      "publishAt": "2027-01-02T08:00:00Z",
+      "title": "Before the Weather Turns",
+      "artist": "Eugène Louis Boudin",
+      "work": "Approaching Storm",
+      "year": "1864",
+      "note": "A heavy gray sky hangs over the sand, and small touches of red stand out below it.",
+      "question": "What is the sky doing above you right now?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/04cb7292-b20b-b313-2c08-19e685b70e7e/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/04cb7292-b20b-b313-2c08-19e685b70e7e/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/27764",
+      "license": "Public domain"
+    },
+    {
+      "id": "2027-01-03-vuillard",
+      "publishAt": "2027-01-03T08:00:00Z",
+      "title": "From One Window to the Hills",
+      "artist": "Édouard Jean Vuillard",
+      "work": "Landscape: Window Overlooking the Woods",
+      "year": "1899",
+      "note": "Someone sits at an open window while fields and trees stretch away beyond the roofs.",
+      "question": "What do you see first when you look out of the nearest window?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/109926",
+      "license": "Public domain"
+    },
+    {
+      "id": "2027-01-05-lan-ying",
+      "publishAt": "2027-01-05T08:00:00Z",
+      "title": "Red Among the Grays",
+      "artist": "Lan Ying",
+      "work": "Landscape in the Style of Ancient Masters: after Gao Kegong",
+      "year": "Ming dynasty (1368–1644), first half of 17th century",
+      "note": "Soft washes of red, gray and blue leave much of the page open.",
+      "question": "Where is there an open, quiet space around you?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/2b5927a7-6a01-62bc-081a-6d0d1f9e3b7d/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/2b5927a7-6a01-62bc-081a-6d0d1f9e3b7d/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/8209",
+      "license": "Public domain"
+    },
+    {
+      "id": "2027-01-06-pissarro",
+      "publishAt": "2027-01-06T08:00:00Z",
+      "title": "Snow on the Slope",
+      "artist": "Camille Pissarro",
+      "work": "Rabbit Warren at Pontoise, Snow",
+      "year": "1879",
+      "note": "Bare trees, snowy roofs and a single figure share a pale winter light.",
+      "question": "What has the season changed in the view nearest you?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/053f9be8-3617-c4ef-36cd-1deb5e13b288/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/053f9be8-3617-c4ef-36cd-1deb5e13b288/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/20530",
       "license": "Public domain"
     }
   ]
