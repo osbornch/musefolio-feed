@@ -208,6 +208,22 @@
       },
       "source": "https://www.artic.edu/artworks/20530",
       "license": "Public domain"
+    },
+    {
+      "id": "2027-01-07-sargent",
+      "publishAt": "2027-01-07T08:00:00Z",
+      "title": "Pale Stems, Warm Ground",
+      "artist": "John Singer Sargent",
+      "work": "Thistles",
+      "year": "1883–89",
+      "note": "Thin pale stems cross and lean over ground of rust and straw colors.",
+      "question": "What near you looks different when you look at its smallest lines?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/79b94ddd-e208-1993-01ab-98f75174fe88/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/79b94ddd-e208-1993-01ab-98f75174fe88/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/145807",
+      "license": "Public domain"
     }
   ]
 }
