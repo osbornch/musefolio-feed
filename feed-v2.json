@@ -224,6 +224,22 @@
       },
       "source": "https://www.artic.edu/artworks/145807",
       "license": "Public domain"
+    },
+    {
+      "id": "2027-01-08-whistler",
+      "publishAt": "2027-01-08T08:00:00Z",
+      "title": "Low Orange Moon",
+      "artist": "James McNeill Whistler",
+      "work": "Nocturne: Blue and Gold—Southampton Water",
+      "year": "1872",
+      "note": "An orange disc hangs low while small lights tremble on the grey water.",
+      "question": "What is the faintest light you can see from where you are?",
+      "image": {
+        "thumb": "https://www.artic.edu/iiif/2/50034c7f-ce51-00f1-430e-a6f7efc233fc/full/600,/0/default.jpg",
+        "full": "https://www.artic.edu/iiif/2/50034c7f-ce51-00f1-430e-a6f7efc233fc/full/1686,/0/default.jpg"
+      },
+      "source": "https://www.artic.edu/artworks/56905",
+      "license": "Public domain"
     }
   ]
 }
